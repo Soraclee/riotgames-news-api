@@ -3,6 +3,117 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#B8418B",
+        "secondary": "#2F2933",
+        "label": "#1F111A"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#B8418B",
+        "secondary": "#2F2933",
+        "label": "#1F111A"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "videoMedia": {
+      "type": "video",
+      "provider": "sanity",
+      "thumbnail": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg?accountingTag=TFT",
+        "dimensions": {
+          "width": 1920,
+          "height": 1080,
+          "aspectRatio": 1.7777777777777777
+        },
+        "colors": {
+          "primary": "#B8418B",
+          "secondary": "#2F2933",
+          "label": "#1F111A"
+        },
+        "mimeType": "image/jpeg"
+      },
+      "dimensions": {
+        "width": 1600,
+        "height": 900
+      },
+      "hasSound": true,
+      "sources": [
+        {
+          "src": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/f888a43080570fb4efa1cee58c346575ba4a21ec.webm?accountingTag=TFT",
+          "type": "video/webm"
+        }
+      ]
+    },
+    "title": "Prismatic Tour Set Trailer",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=t9IgYwbIBiM",
+        "youtubeId": "t9IgYwbIBiM",
+        "videoLengthInSeconds": 120
+      }
+    },
+    "analytics": {
+      "contentId": "67a5f996-addb-4aa2-a8dd-ec60253a3689.en-us",
+      "contentLocale": "en-us",
+      "rev": "OnmPOEr7mtUFZCNyE0kW3Z",
+      "publishDate": "2026-12-01T12:00:00.000Z"
+    },
+    "category": {
+      "machineName": "game_updates",
+      "title": "Game Updates",
+      "description": "The definitive source on all updates coming to the game."
+    },
+    "description": {
+      "type": "html",
+      "body": "Join Pengu, Ionic Spark, Gu Feng, Virtuoso and more as they take the stage and rise to stardom!"
+    },
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "product": {
+      "title": "Teamfight Tactics",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.en-us",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/750d19cb359f0ad94a198d739f0a57d068535df4-960x540.jpg?accountingTag=TFT",
       "dimensions": {
         "width": 960,
@@ -17720,93 +17831,6 @@
       "body": "Need any galaxies slain? Or chibi galaxies? Zed’s your guy in patch 14.15."
     },
     "publishedAt": "2024-08-02T03:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Teamfight Tactics",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.en-us",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "teamfight_tactics_tag",
-        "title": "Teamfight Tactics"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/187beec7d8461827c72d00a2e623527ba2a4e640-1920x1080.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#B88475",
-        "secondary": "#333029",
-        "label": "#754B3F"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/187beec7d8461827c72d00a2e623527ba2a4e640-1920x1080.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#B88475",
-        "secondary": "#333029",
-        "label": "#754B3F"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Bon Bon Bonanza Thematic Showcase",
-    "action": {
-      "type": "youtube_video",
-      "payload": {
-        "url": "https://www.youtube.com/watch?v=ckOlQknZwFE",
-        "youtubeId": "ckOlQknZwFE",
-        "videoLengthInSeconds": 0
-      }
-    },
-    "analytics": {
-      "contentId": "71ffcbbc-f61b-47d9-9be6-f725f8f56e31",
-      "contentLocale": "en-us",
-      "rev": "iuvR1X3un5VQGa5MOH6iZq",
-      "publishDate": "2024-08-01T15:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Game Updates",
-      "description": "The definitive source on all updates coming to the game."
-    },
-    "description": {
-      "type": "html",
-      "body": "Bunnies and baked goods and Bloob (oh my!)"
-    },
-    "publishedAt": "2024-08-01T15:00:00.000Z",
     "promoCardSize": "medium",
     "product": {
       "title": "Teamfight Tactics",

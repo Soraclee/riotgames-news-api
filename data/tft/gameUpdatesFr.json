@@ -3,6 +3,117 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#B8418B",
+        "secondary": "#2F2933",
+        "label": "#1F111A"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#B8418B",
+        "secondary": "#2F2933",
+        "label": "#1F111A"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "videoMedia": {
+      "type": "video",
+      "provider": "sanity",
+      "thumbnail": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6f56caf715f1320c7fb3748ebd96fdd3db1d948e-1920x1080.jpg?accountingTag=TFT",
+        "dimensions": {
+          "width": 1920,
+          "height": 1080,
+          "aspectRatio": 1.7777777777777777
+        },
+        "colors": {
+          "primary": "#B8418B",
+          "secondary": "#2F2933",
+          "label": "#1F111A"
+        },
+        "mimeType": "image/jpeg"
+      },
+      "dimensions": {
+        "width": 1600,
+        "height": 900
+      },
+      "hasSound": true,
+      "sources": [
+        {
+          "src": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/f888a43080570fb4efa1cee58c346575ba4a21ec.webm?accountingTag=TFT",
+          "type": "video/webm"
+        }
+      ]
+    },
+    "title": "Bande-annonce du set Prismatic Tour",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=0ADNIWG5Log",
+        "youtubeId": "0ADNIWG5Log",
+        "videoLengthInSeconds": 121
+      }
+    },
+    "analytics": {
+      "contentId": "67a5f996-addb-4aa2-a8dd-ec60253a3689.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "OnmPOEr7mtUFZCNyE0kW3Z",
+      "publishDate": "2026-12-01T12:00:00.000Z"
+    },
+    "category": {
+      "machineName": "game-updates",
+      "title": "Mises à jour du jeu",
+      "description": "Toutes les infos officielles à propos du jeu."
+    },
+    "description": {
+      "type": "html",
+      "body": "Volez la vedette avec Pengu, Ionic Spark, Gu Feng, le Virtuose et bien d'autres !"
+    },
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "product": {
+      "title": "Teamfight Tactics (fr-fr)",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2046b94758c3bd0f1bf5b07f9969e62611002326-1920x1080.jpg?accountingTag=TFT",
       "dimensions": {
         "width": 1920,
@@ -17770,95 +17881,6 @@
       {
         "machineName": "teamfight_tactics_tag",
         "title": "Teamfight Tactics"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/51258d96822922aba075d753b391f4cf45861caf-1280x720.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1280,
-        "height": 720,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#292D51",
-        "secondary": "#DCEBF9",
-        "label": "#0A0D28"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/51258d96822922aba075d753b391f4cf45861caf-1280x720.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1280,
-        "height": 720,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#292D51",
-        "secondary": "#DCEBF9",
-        "label": "#0A0D28"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Notes de patch 14.9 de Teamfight Tactics",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "/fr-fr/news/game-updates/teamfight-tactics-patch-14-9-notes/"
-      }
-    },
-    "analytics": {
-      "contentId": "articles.bltfd04a415353cbb03.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "JrdCdTB43ZIe9jtTvgejV1",
-      "publishDate": "2024-04-30T18:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game-updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Notes de patch 14.9 de Teamfight Tactics\n20 nouveaux artefacts, 5 nouveaux objets de soutien, des systèmes mis à jour et des équilibrages. Ce patch 14.9 vaut le détour !"
-    },
-    "publishedAt": "2024-04-30T18:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Teamfight Tactics (fr-fr)",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "teamfight_tactics_tag",
-        "title": "Teamfight Tactics"
-      },
-      {
-        "machineName": "teamfight_tactics_patch_notes",
-        "title": "Notes de patch de Teamfight Tactics"
       }
     ]
   }
