@@ -3,6 +3,85 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8b48e7cb0f8668db9e0f40cf430296355bc3821a-1214x683.jpg?accountingTag=LoL",
+      "dimensions": {
+        "width": 1214,
+        "height": 683,
+        "aspectRatio": 1.7774524158125915
+      },
+      "colors": {
+        "primary": "#142824",
+        "secondary": "#DCF9EC",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8b48e7cb0f8668db9e0f40cf430296355bc3821a-1214x683.jpg?accountingTag=LoL",
+      "dimensions": {
+        "width": 1214,
+        "height": 683,
+        "aspectRatio": 1.7774524158125915
+      },
+      "colors": {
+        "primary": "#142824",
+        "secondary": "#DCF9EC",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "Rétrospective League 2026",
+    "action": {
+      "type": "weblink",
+      "payload": {
+        "url": "https://account.riotgames.com/#communication-preferences",
+        "isExternal": true
+      }
+    },
+    "analytics": {
+      "contentId": "b65c1ce3-8a1e-46d1-b3cd-762b83e5568a.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "mBYP3Waq0i3cAANpdwIKMa",
+      "publishDate": "2026-12-01T17:00:00.000Z"
+    },
+    "category": {
+      "machineName": "game-updates",
+      "title": "Mises à jour du jeu",
+      "description": "Toutes les infos officielles à propos du jeu."
+    },
+    "description": {
+      "type": "html",
+      "body": "Confirmez votre adresse email pour revivre vos victoires et vos défaites dans League le 17/12 !"
+    },
+    "publishedAt": "2026-12-01T17:00:00.000Z",
+    "product": {
+      "title": "League of Legends (fr-fr)",
+      "machineName": "league_of_legends",
+      "id": "product.league_of_legends.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/7021a2a1723523a99d360ed13520bf0aeb9ef248-24x24.svg?accountingTag=LoL",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#c89b3c",
+          "secondary": "#1f1f1f",
+          "label": "#1f1f1f"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/606e9cb110e8ebce8d310a3d2d7159ff56cf14ef-1920x1092.jpg?accountingTag=LoL",
       "dimensions": {
         "width": 1920,
@@ -17196,92 +17275,6 @@
       {
         "machineName": "patch_notes",
         "title": "Notes de patch"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/ab2a8c02799e11f864d33f01886fad8bf61436a0-1920x1080.jpg?accountingTag=LoL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#0B0810",
-        "secondary": "#FFD6E4",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/ab2a8c02799e11f864d33f01886fad8bf61436a0-1920x1080.jpg?accountingTag=LoL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#0B0810",
-        "secondary": "#FFD6E4",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Notes de patch 13.6 de Teamfight Tactics (2025)",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "https://teamfighttactics.leagueoflegends.com/fr-fr/news/game-updates/teamfight-tactics-patch-13-6-notes-2025",
-        "isExternal": true
-      }
-    },
-    "analytics": {
-      "contentId": "b0aa4214-49d7-4e3d-adad-8eba0dee45fc.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "YcA5WSLAmTmULVpZA48W84",
-      "publishDate": "2025-02-19T19:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game-updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Le patch 13.6 se concentre sur les buffs des types et des champions qui n'ont pas été assez mis en vedette dans ce set ou dans la série sur laquelle le set est basé (mais ce n'était qu'une coïncidence)."
-    },
-    "publishedAt": "2025-02-19T19:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "League of Legends (fr-fr)",
-      "machineName": "league_of_legends",
-      "id": "product.league_of_legends.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/7021a2a1723523a99d360ed13520bf0aeb9ef248-24x24.svg?accountingTag=LoL",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#c89b3c",
-          "secondary": "#1f1f1f",
-          "label": "#1f1f1f"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "teamfight_tactics_patch_notes",
-        "title": "Notes de patch de Teamfight Tactics"
       }
     ]
   }
