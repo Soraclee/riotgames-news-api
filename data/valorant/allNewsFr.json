@@ -3,6 +3,183 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cff3706d2f4c3814a9915bf3c3f0408680ff89f8-1920x1081.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1081,
+        "aspectRatio": 1.7761332099907492
+      },
+      "colors": {
+        "primary": "#040202",
+        "secondary": "#D6F7FF",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cff3706d2f4c3814a9915bf3c3f0408680ff89f8-1920x1081.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1081,
+        "aspectRatio": 1.7761332099907492
+      },
+      "colors": {
+        "primary": "#040202",
+        "secondary": "#D6F7FF",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "videoMedia": {
+      "type": "video",
+      "provider": "sanity",
+      "dimensions": {
+        "width": 1600,
+        "height": 900
+      },
+      "hasSound": true,
+      "sources": [
+        {
+          "src": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/dfa2e8e21c1f534c2df97bc08a45e8f8207ff038.webm?accountingTag=VAL",
+          "type": "video/webm"
+        }
+      ]
+    },
+    "title": "Ce que nous avons échoué à protéger",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=tsjWXAHSoQ4",
+        "youtubeId": "tsjWXAHSoQ4",
+        "videoLengthInSeconds": 261
+      }
+    },
+    "analytics": {
+      "contentId": "9d15e9b8-3dec-47f0-ab38-7923f4aea7b0.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "BqxxeDxdn14dRyU2ULoVta",
+      "publishDate": "2026-12-05T01:00:00.000Z",
+      "placementSourcing": "listed"
+    },
+    "category": {
+      "machineName": "announcements",
+      "title": "Annonces",
+      "description": "Vous cherchez les infos de base du jeu ? Vous les retrouverez ici."
+    },
+    "description": {
+      "type": "html",
+      "body": "Découvrez la cinématique qui conclut le conflit Sage vs Viper de 2026."
+    },
+    "publishedAt": "2026-12-05T01:00:00.000Z",
+    "product": {
+      "title": "Valorant (fr-fr)",
+      "machineName": "valorant",
+      "id": "product.valorant.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ff4655",
+          "secondary": "#FFD6DA",
+          "label": "#060606"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c0dd6f0a139fd39709301882426f2ea92d3c781-1920x1080.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#1F0F17",
+        "secondary": "#F9FFD6",
+        "label": "#050505"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c0dd6f0a139fd39709301882426f2ea92d3c781-1920x1080.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#1F0F17",
+        "secondary": "#F9FFD6",
+        "label": "#050505"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "C’est l’heure du FLASHBACK",
+    "action": {
+      "type": "weblink",
+      "payload": {
+        "url": "http://flashback.playvalorant.com/",
+        "isExternal": true
+      }
+    },
+    "analytics": {
+      "contentId": "a4be7714-f123-41c9-b8dd-0eead8db903c.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "BqxxeDxdn14dRyU2ULoS0W",
+      "publishDate": "2026-12-04T22:00:00.000Z",
+      "placementSourcing": "listed"
+    },
+    "category": {
+      "machineName": "announcements",
+      "title": "Annonces",
+      "description": "Vous cherchez les infos de base du jeu ? Vous les retrouverez ici."
+    },
+    "description": {
+      "type": "html",
+      "body": "Découvrez comment vous vous êtes démarqué cette année, sélectionnez votre flex et consultez vos statistiques de progression, puis récupérez des récompenses exclusives."
+    },
+    "publishedAt": "2026-12-04T22:00:00.000Z",
+    "promoCardSize": "medium",
+    "product": {
+      "title": "Valorant (fr-fr)",
+      "machineName": "valorant",
+      "id": "product.valorant.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ff4655",
+          "secondary": "#FFD6DA",
+          "label": "#060606"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/51cd2541c2cf9ca7f1e96a59346fa4cb1045ebfc-1920x1080.jpg?accountingTag=VAL",
       "dimensions": {
         "width": 1920,
@@ -16763,171 +16940,5 @@
         "title": "Notes de patch"
       }
     ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/1c1776bd1bdd921061a53953d81a393ef69ce633-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#A8A4B8",
-        "secondary": "#2B2933",
-        "label": "#342C51"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/1c1776bd1bdd921061a53953d81a393ef69ce633-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#A8A4B8",
-        "secondary": "#2B2933",
-        "label": "#342C51"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Notes de patch 10.07 de VALORANT",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "/fr-fr/news/valorant-patch-notes-10-07"
-      }
-    },
-    "analytics": {
-      "contentId": "b20d5aa6-831b-4559-90a7-877cc64930d2.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "ugA9rRsA0FWcU8w2gwSAe6",
-      "publishDate": "2025-04-15T13:00:00.000Z",
-      "placementSourcing": "listed"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Corrections de bugs pour les agents et l'interface, nouvelle vue chronologique pour les consoles, et plus encore."
-    },
-    "publishedAt": "2025-04-15T13:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Valorant (fr-fr)",
-      "machineName": "valorant",
-      "id": "product.valorant.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ff4655",
-          "secondary": "#FFD6DA",
-          "label": "#060606"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "patch_notes",
-        "title": "Notes de patch"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/55466235d285ed40d7efcbbec2f94aff1c0f5bea-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#12090B",
-        "secondary": "#F3FFD6",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/55466235d285ed40d7efcbbec2f94aff1c0f5bea-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#12090B",
-        "secondary": "#F3FFD6",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Les packs VCT des champions de l'Ascension sont maintenant disponibles",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "https://valorantesports.com/fr-fr/news/vct-ascended-team-bundles-are-now-available"
-      }
-    },
-    "analytics": {
-      "contentId": "9cbdc1e4-ace0-4b78-b605-c50b0af63bbe.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "PdiNDqd28RLrQnAZ4bmADN",
-      "publishDate": "2025-04-09T21:00:00.000Z",
-      "placementSourcing": "listed"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Célébrez les champions de l'Ascension avec ces nouvelles capsules d'équipe !"
-    },
-    "publishedAt": "2025-04-09T21:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Valorant (fr-fr)",
-      "machineName": "valorant",
-      "id": "product.valorant.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ff4655",
-          "secondary": "#FFD6DA",
-          "label": "#060606"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    }
   }
 ]

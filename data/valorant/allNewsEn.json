@@ -3,6 +3,183 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cff3706d2f4c3814a9915bf3c3f0408680ff89f8-1920x1081.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1081,
+        "aspectRatio": 1.7761332099907492
+      },
+      "colors": {
+        "primary": "#040202",
+        "secondary": "#D6F7FF",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/cff3706d2f4c3814a9915bf3c3f0408680ff89f8-1920x1081.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1081,
+        "aspectRatio": 1.7761332099907492
+      },
+      "colors": {
+        "primary": "#040202",
+        "secondary": "#D6F7FF",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "videoMedia": {
+      "type": "video",
+      "provider": "sanity",
+      "dimensions": {
+        "width": 1600,
+        "height": 900
+      },
+      "hasSound": true,
+      "sources": [
+        {
+          "src": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/dfa2e8e21c1f534c2df97bc08a45e8f8207ff038.webm?accountingTag=VAL",
+          "type": "video/webm"
+        }
+      ]
+    },
+    "title": "What We Couldn’t Save",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=Uzmv6sNKZhs",
+        "youtubeId": "Uzmv6sNKZhs",
+        "videoLengthInSeconds": 261
+      }
+    },
+    "analytics": {
+      "contentId": "9d15e9b8-3dec-47f0-ab38-7923f4aea7b0.en-us",
+      "contentLocale": "en-us",
+      "rev": "BqxxeDxdn14dRyU2ULoVta",
+      "publishDate": "2026-12-05T01:00:00.000Z",
+      "placementSourcing": "listed"
+    },
+    "category": {
+      "machineName": "announcements",
+      "title": "Announcements",
+      "description": "Looking for need-to-know game info? You'll find it here."
+    },
+    "description": {
+      "type": "html",
+      "body": "See the cinematic conclusion to the 2026 Sage vs Viper Conflict."
+    },
+    "publishedAt": "2026-12-05T01:00:00.000Z",
+    "product": {
+      "title": "Valorant (en-us)",
+      "machineName": "valorant",
+      "id": "product.valorant.en-us",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ff4655",
+          "secondary": "#FFD6DA",
+          "label": "#060606"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c0dd6f0a139fd39709301882426f2ea92d3c781-1920x1080.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#1F0F17",
+        "secondary": "#F9FFD6",
+        "label": "#050505"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c0dd6f0a139fd39709301882426f2ea92d3c781-1920x1080.jpg?accountingTag=VAL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#1F0F17",
+        "secondary": "#F9FFD6",
+        "label": "#050505"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "It’s FLASHBACK Time",
+    "action": {
+      "type": "weblink",
+      "payload": {
+        "url": "http://flashback.playvalorant.com/",
+        "isExternal": true
+      }
+    },
+    "analytics": {
+      "contentId": "a4be7714-f123-41c9-b8dd-0eead8db903c.en-us",
+      "contentLocale": "en-us",
+      "rev": "BqxxeDxdn14dRyU2ULoS0W",
+      "publishDate": "2026-12-04T22:00:00.000Z",
+      "placementSourcing": "listed"
+    },
+    "category": {
+      "machineName": "announcements",
+      "title": "Announcements",
+      "description": "Looking for need-to-know game info? You'll find it here."
+    },
+    "description": {
+      "type": "html",
+      "body": "See how you stacked up this year, lock in your flex and grind stats, and claim exclusive rewards."
+    },
+    "publishedAt": "2026-12-04T22:00:00.000Z",
+    "promoCardSize": "medium",
+    "product": {
+      "title": "Valorant (en-us)",
+      "machineName": "valorant",
+      "id": "product.valorant.en-us",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ff4655",
+          "secondary": "#FFD6DA",
+          "label": "#060606"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/51cd2541c2cf9ca7f1e96a59346fa4cb1045ebfc-1920x1080.jpg?accountingTag=VAL",
       "dimensions": {
         "width": 1920,
@@ -16603,166 +16780,5 @@
         "title": "Patch Notes"
       }
     ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/02c5503a8a9814082072c8d82ba666e55ddb2fc0-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#4A274F",
-        "secondary": "#E1DCF9",
-        "label": "#220926"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/02c5503a8a9814082072c8d82ba666e55ddb2fc0-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#4A274F",
-        "secondary": "#E1DCF9",
-        "label": "#220926"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Team Tarik vs Team Toast play Corrode | New Map Showmatch | VALORANT",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "https://www.youtube.com/watch?v=e59mQv4ponw",
-        "isExternal": true
-      }
-    },
-    "analytics": {
-      "contentId": "174d32c5-85a5-4a8e-9145-1f8ffa28d7d8.en-us",
-      "contentLocale": "en-us",
-      "rev": "a4mhqh9AqcuhVS2XlOze99",
-      "publishDate": "2025-06-22T18:30:00.000Z",
-      "placementSourcing": "listed"
-    },
-    "category": {
-      "machineName": "esports",
-      "title": "Esports",
-      "description": "The world stage for professional VALORANT."
-    },
-    "description": {
-      "type": "html",
-      "body": "Watch as Team Tarik vs. Team Toast play the first live match on the new VALORANT Map Corrode."
-    },
-    "publishedAt": "2025-06-22T18:30:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Valorant (en-us)",
-      "machineName": "valorant",
-      "id": "product.valorant.en-us",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ff4655",
-          "secondary": "#FFD6DA",
-          "label": "#060606"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    }
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/70c1fd08e37677c94a5854920e9a8b6835536b0d-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#271414",
-        "secondary": "#DCDCF9",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/70c1fd08e37677c94a5854920e9a8b6835536b0d-1920x1080.jpg?accountingTag=VAL",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#271414",
-        "secondary": "#DCDCF9",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Behind the Walls of Corrode // Dev Diaries",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "https://www.youtube.com/watch?v=KUV039XgYrc",
-        "isExternal": true
-      }
-    },
-    "analytics": {
-      "contentId": "86c1fdac-5d9a-4aea-a5a6-a1fb4ff52b5c.en-us",
-      "contentLocale": "en-us",
-      "rev": "ICdTnj8FwQdzrJbyctFYjC",
-      "publishDate": "2025-06-22T16:05:00.000Z",
-      "placementSourcing": "listed"
-    },
-    "category": {
-      "machineName": "dev",
-      "title": "Dev",
-      "description": "An inside look at the whats, whys, and hows of VALORANT."
-    },
-    "description": {
-      "type": "html",
-      "body": "Hear how the dev team approached designing VALORANT’s newest map,\nCorrode."
-    },
-    "publishedAt": "2025-06-22T16:05:00.000Z",
-    "product": {
-      "title": "Valorant (en-us)",
-      "machineName": "valorant",
-      "id": "product.valorant.en-us",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/e5be4d2bb291c9f399ea1fde8ae2c69dc256733e-24x24.svg?accountingTag=VAL",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ff4655",
-          "secondary": "#FFD6DA",
-          "label": "#060606"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    }
   }
 ]
