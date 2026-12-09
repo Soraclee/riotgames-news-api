@@ -278,6 +278,87 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/750d19cb359f0ad94a198d739f0a57d068535df4-960x540.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 960,
+        "height": 540,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#AAB8A0",
+        "secondary": "#2A2933",
+        "label": "#7FA85D"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/750d19cb359f0ad94a198d739f0a57d068535df4-960x540.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 960,
+        "height": 540,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#AAB8A0",
+        "secondary": "#2A2933",
+        "label": "#7FA85D"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "TFT Patch 18.7 Rundown",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=LQsq98PgbBs",
+        "youtubeId": "LQsq98PgbBs",
+        "videoLengthInSeconds": 869
+      }
+    },
+    "analytics": {
+      "contentId": "296ae137-6207-4107-bfd5-cbeb93c32c20.en-us",
+      "contentLocale": "en-us",
+      "rev": "KkcDhJ9odEJrm0BZCBQtFh",
+      "publishDate": "2026-11-17T19:00:00.000Z"
+    },
+    "category": {
+      "machineName": "game_updates",
+      "title": "Game Updates",
+      "description": "The definitive source on all updates coming to the game."
+    },
+    "description": {
+      "type": "html",
+      "body": "Everything you need to know about patch 18.5 with Riot Truexy"
+    },
+    "publishedAt": "2026-11-17T19:00:00.000Z",
+    "promoCardSize": "medium",
+    "product": {
+      "title": "Teamfight Tactics",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.en-us",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2046b94758c3bd0f1bf5b07f9969e62611002326-1920x1080.jpg?accountingTag=TFT",
       "dimensions": {
         "width": 1920,
@@ -357,87 +438,6 @@
         "title": "Patch Notes"
       }
     ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/750d19cb359f0ad94a198d739f0a57d068535df4-960x540.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 960,
-        "height": 540,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#AAB8A0",
-        "secondary": "#2A2933",
-        "label": "#7FA85D"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/750d19cb359f0ad94a198d739f0a57d068535df4-960x540.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 960,
-        "height": 540,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#AAB8A0",
-        "secondary": "#2A2933",
-        "label": "#7FA85D"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "TFT Patch 18.7 Rundown",
-    "action": {
-      "type": "youtube_video",
-      "payload": {
-        "url": "https://www.youtube.com/watch?v=LQsq98PgbBs",
-        "youtubeId": "LQsq98PgbBs",
-        "videoLengthInSeconds": 869
-      }
-    },
-    "analytics": {
-      "contentId": "296ae137-6207-4107-bfd5-cbeb93c32c20.en-us",
-      "contentLocale": "en-us",
-      "rev": "KkcDhJ9odEJrm0BZCBQtFh",
-      "publishDate": "2026-11-17T19:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Game Updates",
-      "description": "The definitive source on all updates coming to the game."
-    },
-    "description": {
-      "type": "html",
-      "body": "Everything you need to know about patch 18.5 with Riot Truexy"
-    },
-    "publishedAt": "2026-11-17T19:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Teamfight Tactics",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.en-us",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    }
   },
   {
     "media": {
@@ -620,85 +620,6 @@
     "media": {
       "type": "image",
       "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/35c3636cd07756ab2dd17add52cd9da57cff4f63-960x540.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 960,
-        "height": 540,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#ABB8A1",
-        "secondary": "#2A2933",
-        "label": "#80A85D"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/35c3636cd07756ab2dd17add52cd9da57cff4f63-960x540.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 960,
-        "height": 540,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#ABB8A1",
-        "secondary": "#2A2933",
-        "label": "#80A85D"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "TFT Patch 18.6 Rundown",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "https://youtu.be/1ytCEWYlztU",
-        "isExternal": true
-      }
-    },
-    "analytics": {
-      "contentId": "fa8a48d7-2715-4e3e-b762-33e00968f2ee.en-us",
-      "contentLocale": "en-us",
-      "rev": "MoUhEtOWHNIDVAplxImaMF",
-      "publishDate": "2026-11-03T19:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Game Updates",
-      "description": "The definitive source on all updates coming to the game."
-    },
-    "description": {
-      "type": "html",
-      "body": "Everything you need to know about patch 18.5 with Riot Truexy"
-    },
-    "publishedAt": "2026-11-03T19:00:00.000Z",
-    "product": {
-      "title": "Teamfight Tactics",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.en-us",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    }
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7aaebca3079aebd84cd6c257a16beeb8a8ff31fb-1920x1080.jpg?accountingTag=TFT",
       "dimensions": {
         "width": 1920,
@@ -778,6 +699,85 @@
         "title": "Patch Notes"
       }
     ]
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/35c3636cd07756ab2dd17add52cd9da57cff4f63-960x540.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 960,
+        "height": 540,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#ABB8A1",
+        "secondary": "#2A2933",
+        "label": "#80A85D"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/35c3636cd07756ab2dd17add52cd9da57cff4f63-960x540.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 960,
+        "height": 540,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#ABB8A1",
+        "secondary": "#2A2933",
+        "label": "#80A85D"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "TFT Patch 18.6 Rundown",
+    "action": {
+      "type": "weblink",
+      "payload": {
+        "url": "https://youtu.be/1ytCEWYlztU",
+        "isExternal": true
+      }
+    },
+    "analytics": {
+      "contentId": "fa8a48d7-2715-4e3e-b762-33e00968f2ee.en-us",
+      "contentLocale": "en-us",
+      "rev": "MoUhEtOWHNIDVAplxImaMF",
+      "publishDate": "2026-11-03T19:00:00.000Z"
+    },
+    "category": {
+      "machineName": "game_updates",
+      "title": "Game Updates",
+      "description": "The definitive source on all updates coming to the game."
+    },
+    "description": {
+      "type": "html",
+      "body": "Everything you need to know about patch 18.5 with Riot Truexy"
+    },
+    "publishedAt": "2026-11-03T19:00:00.000Z",
+    "product": {
+      "title": "Teamfight Tactics",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.en-us",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
   },
   {
     "media": {
