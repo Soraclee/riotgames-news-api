@@ -3,6 +3,87 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d33bf3c355a45e4d2da4a14dab5f7917d789cedc-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#2A2915",
+        "secondary": "#DCECF9",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d33bf3c355a45e4d2da4a14dab5f7917d789cedc-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#2A2915",
+        "secondary": "#DCECF9",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "TFT : après la tournée",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=Y0kOOSTUG0M",
+        "youtubeId": "Y0kOOSTUG0M",
+        "videoLengthInSeconds": 521
+      }
+    },
+    "analytics": {
+      "contentId": "9ca910f0-102f-44e2-91a1-6ba26b5db7ea.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "6odWQdAxZ2FUmnddLIO9cb",
+      "publishDate": "2026-12-13T22:30:00.000Z",
+      "placementSourcing": "listed"
+    },
+    "category": {
+      "machineName": "game-updates",
+      "title": "Mises à jour du jeu",
+      "description": "Toutes les infos officielles à propos du jeu."
+    },
+    "description": {
+      "type": "html",
+      "body": "Geoff et Peter discutent de l'année 2026, notre transition vers Unreal et l'avenir du jeu en 2027 !"
+    },
+    "publishedAt": "2026-12-13T22:30:00.000Z",
+    "product": {
+      "title": "Teamfight Tactics (fr-fr)",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/95bd003c1aa2e4b140e49fce0e9c3d426a241cc9-1920x1080.png?accountingTag=TFT",
       "dimensions": {
         "width": 1920,
@@ -17472,108 +17553,6 @@
       {
         "machineName": "teamfight_tactics_esports",
         "title": "E-sport Teamfight Tactics"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c8ece0c9c14d613708bac82ca40796f5b43e948-1920x1080.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#362E1B",
-        "secondary": "#DCE4F9",
-        "label": "#080602"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c8ece0c9c14d613708bac82ca40796f5b43e948-1920x1080.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#362E1B",
-        "secondary": "#DCE4F9",
-        "label": "#080602"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "videoMedia": {
-      "type": "video",
-      "provider": "sanity",
-      "dimensions": {
-        "width": 1600,
-        "height": 900
-      },
-      "sources": [
-        {
-          "src": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/58e4b611cf80be2a6f240ccdcd57a6711bd093b4.webm?accountingTag=TFT",
-          "type": "video/webm"
-        }
-      ]
-    },
-    "title": "Présentation d'Orianna fleur spirituelle chibi",
-    "action": {
-      "type": "youtube_video",
-      "payload": {
-        "url": "https://www.youtube.com/watch?v=rKI_AVjKvbY",
-        "youtubeId": "rKI_AVjKvbY",
-        "videoLengthInSeconds": 0
-      }
-    },
-    "analytics": {
-      "contentId": "abd40d69-ded4-4270-b8e0-ea5c804c2027.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "abDHz2fAvwwOn7ufixrGZw",
-      "publishDate": "2025-06-26T13:00:00.000Z",
-      "placementSourcing": "listed"
-    },
-    "category": {
-      "machineName": "game-updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Orianna fleur spirituelle chibi est là pour remettre les pendules à l'heure !"
-    },
-    "publishedAt": "2025-06-26T13:00:00.000Z",
-    "promoCardSize": "small",
-    "product": {
-      "title": "Teamfight Tactics (fr-fr)",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "teamfight_tactics_new_content_",
-        "title": "Nouveau contenu de Teamfight Tactics"
       }
     ]
   }

@@ -3,6 +3,86 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d33bf3c355a45e4d2da4a14dab5f7917d789cedc-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#2A2915",
+        "secondary": "#DCECF9",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d33bf3c355a45e4d2da4a14dab5f7917d789cedc-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#2A2915",
+        "secondary": "#DCECF9",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "TFT After the Tour",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=pk05aAN8ZQA",
+        "youtubeId": "pk05aAN8ZQA",
+        "videoLengthInSeconds": 521
+      }
+    },
+    "analytics": {
+      "contentId": "9ca910f0-102f-44e2-91a1-6ba26b5db7ea.en-us",
+      "contentLocale": "en-us",
+      "rev": "6odWQdAxZ2FUmnddLIO2lQ",
+      "publishDate": "2026-12-13T22:30:00.000Z"
+    },
+    "category": {
+      "machineName": "game_updates",
+      "title": "Game Updates",
+      "description": "The definitive source on all updates coming to the game."
+    },
+    "description": {
+      "type": "html",
+      "body": "Geoff and Peter reflect on 2026, our Unreal transition, and look forward to what’s on the menu in 2027!"
+    },
+    "publishedAt": "2026-12-13T22:30:00.000Z",
+    "product": {
+      "title": "Teamfight Tactics",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.en-us",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg?accountingTag=TFT",
       "dimensions": {
         "width": 1920,
@@ -17756,94 +17836,5 @@
         "mimeType": "image/svg+xml"
       }
     }
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/b533a187a464030c840c853c6dbf3157ea0de4e7-1280x720.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1280,
-        "height": 720,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#412138",
-        "secondary": "#F7DCF9",
-        "label": "#150511"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/b533a187a464030c840c853c6dbf3157ea0de4e7-1280x720.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1280,
-        "height": 720,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#412138",
-        "secondary": "#F7DCF9",
-        "label": "#150511"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "New TFT Workshop Mode - Tocker’s Trials",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "/en-us/news/game-updates/new-tft-workshop-mode-tockers-trials"
-      }
-    },
-    "analytics": {
-      "contentId": "7f500345-1945-4b20-b7dc-e076a225d5bf",
-      "contentLocale": "en-us",
-      "rev": "iuvR1X3un5VQGa5MOH6iZq",
-      "publishDate": "2024-08-13T15:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Game Updates",
-      "description": "The definitive source on all updates coming to the game."
-    },
-    "description": {
-      "type": "html",
-      "body": "Experience Magic n’ Mayhem in a whole new way with TFT’s new limited-time PvE mode!"
-    },
-    "publishedAt": "2024-08-13T15:00:00.000Z",
-    "promoCardSize": "small",
-    "product": {
-      "title": "Teamfight Tactics",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.en-us",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "teamfight_tactics_tag",
-        "title": "Teamfight Tactics"
-      },
-      {
-        "machineName": "teamfight_tactics_new_content_",
-        "title": "Teamfight Tactics New Content"
-      }
-    ]
   }
 ]

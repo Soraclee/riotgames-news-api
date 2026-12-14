@@ -3,6 +3,86 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d33bf3c355a45e4d2da4a14dab5f7917d789cedc-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#2A2915",
+        "secondary": "#DCECF9",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d33bf3c355a45e4d2da4a14dab5f7917d789cedc-1920x1080.jpg?accountingTag=TFT",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#2A2915",
+        "secondary": "#DCECF9",
+        "label": "#000000"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "TFT : après la tournée",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=Y0kOOSTUG0M",
+        "youtubeId": "Y0kOOSTUG0M",
+        "videoLengthInSeconds": 521
+      }
+    },
+    "analytics": {
+      "contentId": "9ca910f0-102f-44e2-91a1-6ba26b5db7ea.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "6odWQdAxZ2FUmnddLIO9cb",
+      "publishDate": "2026-12-13T22:30:00.000Z"
+    },
+    "category": {
+      "machineName": "game-updates",
+      "title": "Mises à jour du jeu",
+      "description": "Toutes les infos officielles à propos du jeu."
+    },
+    "description": {
+      "type": "html",
+      "body": "Geoff et Peter discutent de l'année 2026, notre transition vers Unreal et l'avenir du jeu en 2027 !"
+    },
+    "publishedAt": "2026-12-13T22:30:00.000Z",
+    "product": {
+      "title": "Teamfight Tactics (fr-fr)",
+      "machineName": "teamfight_tactics",
+      "id": "product.teamfight_tactics.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#ffb60d",
+          "secondary": "#F9F6DC",
+          "label": "#241C09"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d4421dccbeccae802de94be809a4d8a19ce1859-1920x1080.jpg?accountingTag=TFT",
       "dimensions": {
         "width": 1920,
@@ -17790,91 +17870,6 @@
       {
         "machineName": "patch_notes",
         "title": "Notes de patch"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/f4a9276c630ad6c6f05340b31348a6be9e1efabe-1280x720.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1280,
-        "height": 720,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#552E2B",
-        "secondary": "#F9E4DC",
-        "label": "#2D0E0B"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/f4a9276c630ad6c6f05340b31348a6be9e1efabe-1280x720.jpg?accountingTag=TFT",
-      "dimensions": {
-        "width": 1280,
-        "height": 720,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#552E2B",
-        "secondary": "#F9E4DC",
-        "label": "#2D0E0B"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Notes de patch 14.11 de Teamfight Tactics",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "/fr-fr/news/game-updates/teamfight-tactics-patch-14-11-notes/"
-      }
-    },
-    "analytics": {
-      "contentId": "16b01342-8ab2-4ac6-8b1d-c9768774163e",
-      "contentLocale": "fr-fr",
-      "rev": "wcF0J7hsRskGUKiR1QCezr",
-      "publishDate": "2024-05-29T18:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game-updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Le patch 14.11 est plutôt mince en termes de gameplay, avec seulement un buff par-ci, un nerf par-là et l'apparition de la Lame maudite... mais il marque aussi l'inauguration de notre boutique rotative, l'arrivée d'Ezreal chibi et le portage de l'organisateur d'équipe sur mobile !"
-    },
-    "publishedAt": "2024-05-29T18:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Teamfight Tactics (fr-fr)",
-      "machineName": "teamfight_tactics",
-      "id": "product.teamfight_tactics.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization_live/99f44365b1293979d094be183adfc57ee1d8f529-24x24.svg?accountingTag=TFT",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#ffb60d",
-          "secondary": "#F9F6DC",
-          "label": "#241C09"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "teamfight_tactics_patch_notes",
-        "title": "Notes de patch de Teamfight Tactics"
       }
     ]
   }
