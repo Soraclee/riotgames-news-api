@@ -3,6 +3,86 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad5121d003f8571ed45d12a1d4dadc22bf9ea5d5-1920x1080.jpg?accountingTag=LoL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#572B47",
+        "secondary": "#EBDCF9",
+        "label": "#2F0C22"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/ad5121d003f8571ed45d12a1d4dadc22bf9ea5d5-1920x1080.jpg?accountingTag=LoL",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#572B47",
+        "secondary": "#EBDCF9",
+        "label": "#2F0C22"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "Les groupes (virtuels) sont de retour",
+    "action": {
+      "type": "youtube_video",
+      "payload": {
+        "url": "https://www.youtube.com/watch?v=XzzNlCQV3F8",
+        "youtubeId": "XzzNlCQV3F8",
+        "videoLengthInSeconds": 1068
+      }
+    },
+    "analytics": {
+      "contentId": "0ee07f54-6f7b-4ed5-943d-59e70c8a830a.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "rLNOSvAVqrf28EcdNxJwgS",
+      "publishDate": "2026-12-15T18:00:00.000Z"
+    },
+    "category": {
+      "machineName": "dev",
+      "title": "Dev",
+      "description": "Les coulisses de League of Legends."
+    },
+    "description": {
+      "type": "html",
+      "body": "K/DA, True Damage, le Prismatic Tour... Les musiques de Riot sont nées de quelques notes."
+    },
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "product": {
+      "title": "League of Legends (fr-fr)",
+      "machineName": "league_of_legends",
+      "id": "product.league_of_legends.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/7021a2a1723523a99d360ed13520bf0aeb9ef248-24x24.svg?accountingTag=LoL",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#c89b3c",
+          "secondary": "#1f1f1f",
+          "label": "#1f1f1f"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    }
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/84fbc0e4be52a8b62971ac58f3857eb79de03cba-1920x1080.png?accountingTag=LoL",
       "dimensions": {
         "width": 1920,
@@ -17168,91 +17248,6 @@
       {
         "machineName": "quick_lol_thoughts",
         "title": "Quelques pensées"
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f121d258ce0bbf6c2580d2b72805b1c43af2700a-1783x1000.jpg?accountingTag=LoL",
-      "dimensions": {
-        "width": 1783,
-        "height": 1000,
-        "aspectRatio": 1.783
-      },
-      "colors": {
-        "primary": "#7A28B8",
-        "secondary": "#292933",
-        "label": "#08050A"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f121d258ce0bbf6c2580d2b72805b1c43af2700a-1783x1000.jpg?accountingTag=LoL",
-      "dimensions": {
-        "width": 1783,
-        "height": 1000,
-        "aspectRatio": 1.783
-      },
-      "colors": {
-        "primary": "#7A28B8",
-        "secondary": "#292933",
-        "label": "#08050A"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Plan d'action des champions : avril 2022",
-    "action": {
-      "type": "weblink",
-      "payload": {
-        "url": "/fr-fr/news/dev/champion-roadmap-april-2022/"
-      }
-    },
-    "analytics": {
-      "contentId": "articles.blt6d4a98be2897af32.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "JrdCdTB43ZIe9jtTvrscU3",
-      "publishDate": "2022-04-18T17:00:00.000Z"
-    },
-    "category": {
-      "machineName": "dev",
-      "title": "Dev",
-      "description": "Les coulisses de League of Legends."
-    },
-    "description": {
-      "type": "html",
-      "body": "Une impératrice, un inconnu original, Udyr, Aurelion Sol, Skarner, et une nouvelle zone de Shurima."
-    },
-    "publishedAt": "2022-04-18T17:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "League of Legends (fr-fr)",
-      "machineName": "league_of_legends",
-      "id": "product.league_of_legends.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/7021a2a1723523a99d360ed13520bf0aeb9ef248-24x24.svg?accountingTag=LoL",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#c89b3c",
-          "secondary": "#1f1f1f",
-          "label": "#1f1f1f"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "champion_roadmap",
-        "title": "Plan d'action des champions"
       }
     ]
   }
