@@ -3,6 +3,89 @@
     "media": {
       "type": "image",
       "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e9bd7dde263f7e1e3d0fb4becbb112dd8b423f06-1920x1080.jpg?accountingTag=WR",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#6583B8",
+        "secondary": "#33292D",
+        "label": "#1A2230"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "imageMedia": {
+      "type": "image",
+      "provider": "sanity",
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e9bd7dde263f7e1e3d0fb4becbb112dd8b423f06-1920x1080.jpg?accountingTag=WR",
+      "dimensions": {
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7777777777777777
+      },
+      "colors": {
+        "primary": "#6583B8",
+        "secondary": "#33292D",
+        "label": "#1A2230"
+      },
+      "mimeType": "image/jpeg"
+    },
+    "title": "Coup d'œil sur l'avenir : Wild Rift en 2027.",
+    "action": {
+      "type": "weblink",
+      "payload": {
+        "url": "/fr-fr/news/game-updates/looking-ahead-wild-rift-in-2027"
+      }
+    },
+    "analytics": {
+      "contentId": "36bb17b3-b624-419e-a3fe-6b1f1b7ca731.fr-fr",
+      "contentLocale": "fr-fr",
+      "rev": "o4qaFqnGGy3H4f4hycln7b",
+      "publishDate": "2026-12-17T18:00:00.000Z"
+    },
+    "category": {
+      "machineName": "game_updates",
+      "title": "Mises à jour du jeu",
+      "description": "Toutes les infos officielles à propos du jeu."
+    },
+    "description": {
+      "type": "html",
+      "body": "Découvrez ce qui vous attend dans Wild Rift en 2027 : des mises à jour de champions, un gameplay en constante évolution, des améliorations du mode Classé, de nouvelles façons de jouer, ainsi que nos priorités pour l'année à venir."
+    },
+    "publishedAt": "2026-12-17T18:00:00.000Z",
+    "product": {
+      "title": "Wildrift",
+      "machineName": "wildrift",
+      "id": "product.wildrift.fr-fr",
+      "media": {
+        "type": "image",
+        "provider": "sanity",
+        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/3a8b726f12edb8b70843502917ec331209a92a94-24x24.svg?accountingTag=WR",
+        "dimensions": {
+          "width": 24,
+          "height": 24,
+          "aspectRatio": 1
+        },
+        "colors": {
+          "primary": "#2ed5ff"
+        },
+        "mimeType": "image/svg+xml"
+      }
+    },
+    "tags": [
+      {
+        "machineName": "dev_diary",
+        "title": "/dev diary",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "media": {
+      "type": "image",
+      "provider": "sanity",
       "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6b84f8ab7b5a7c57075533f246e0d3f3427fd40a-2048x1077.jpg?accountingTag=WR",
       "dimensions": {
         "width": 2048,
@@ -16221,92 +16304,6 @@
       {
         "machineName": "volibear",
         "title": "Volibear",
-        "description": ""
-      }
-    ]
-  },
-  {
-    "media": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8fdab932d158abc02d403678ba791e272a5bface-1920x1080.jpg?accountingTag=WR",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#170B13",
-        "secondary": "#FFE9D6",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "imageMedia": {
-      "type": "image",
-      "provider": "sanity",
-      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/8fdab932d158abc02d403678ba791e272a5bface-1920x1080.jpg?accountingTag=WR",
-      "dimensions": {
-        "width": 1920,
-        "height": 1080,
-        "aspectRatio": 1.7777777777777777
-      },
-      "colors": {
-        "primary": "#170B13",
-        "secondary": "#FFE9D6",
-        "label": "#000000"
-      },
-      "mimeType": "image/jpeg"
-    },
-    "title": "Aperçu d’Ornn",
-    "action": {
-      "type": "youtube_video",
-      "payload": {
-        "url": "https://www.youtube.com/watch?v=CqFUesTCuf4",
-        "youtubeId": "CqFUesTCuf4",
-        "videoLengthInSeconds": 0
-      }
-    },
-    "analytics": {
-      "contentId": "articles.bltd9433ab75b55d642.fr-fr",
-      "contentLocale": "fr-fr",
-      "rev": "JrdCdTB43ZIe9jtTvh2fQj",
-      "publishDate": "2023-06-20T00:00:00.000Z"
-    },
-    "category": {
-      "machineName": "game_updates",
-      "title": "Mises à jour du jeu",
-      "description": "Toutes les infos officielles à propos du jeu."
-    },
-    "description": {
-      "type": "html",
-      "body": "Forgez votre propre destin avec Ornn, Dieu de la forge volcanique, dès le 20 juin CEST."
-    },
-    "publishedAt": "2023-06-20T00:00:00.000Z",
-    "promoCardSize": "medium",
-    "product": {
-      "title": "Wildrift",
-      "machineName": "wildrift",
-      "id": "product.wildrift.fr-fr",
-      "media": {
-        "type": "image",
-        "provider": "sanity",
-        "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/content_organization/3a8b726f12edb8b70843502917ec331209a92a94-24x24.svg?accountingTag=WR",
-        "dimensions": {
-          "width": 24,
-          "height": 24,
-          "aspectRatio": 1
-        },
-        "colors": {
-          "primary": "#2ed5ff"
-        },
-        "mimeType": "image/svg+xml"
-      }
-    },
-    "tags": [
-      {
-        "machineName": "ornn",
-        "title": "Ornn",
         "description": ""
       }
     ]
